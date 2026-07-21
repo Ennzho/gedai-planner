@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GEDAI Planner</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<header>
+
+    <div class="logo">
+
+        <div class="logo-circle">
+
+            ✨
+
+        </div>
+
+        <div>
+
+            <h1>GEDAI Planner</h1>
+
+            <p>Planejamento de Conteúdo</p>
+
+        </div>
+
+    </div>
+
+    <button id="newPost">
+
+        + Novo Post
+
+    </button>
+
+</header>
+
+<main>
+
+    <aside>
+
+        <div class="card">
+
+            <h3>📊 Estatísticas</h3>
+
+            <div class="info">
+
+                <span>Total</span>
+
+                <strong id="totalPosts">0</strong>
+
+            </div>
+
+            <div class="info">
+
+                <span>Postados</span>
+
+                <strong id="postedPosts">0</strong>
+
+            </div>
+
+            <div class="info">
+
+                <span>Pendentes</span>
+
+                <strong id="pendingPosts">0</strong>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🔍 Pesquisa</h3>
+
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Pesquisar...">
+        </div>
+
+        <div class="card">
+
+            <h3>🎯 Filtro</h3>
+
+            <select id="filterType">
+
+                <option value="Todos">Todos</option>
+                <option>Feed</option>
+                <option>Stories</option>
+                <option>Reels</option>
+                <option>Carrossel</option>
+
+            </select>
+
+        </div>
+
+        <div class="card">
+
+            <button id="exportBtn">
+
+                Exportar Backup
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <section class="calendarSection">
+
+        <div class="calendarHeader">
+
+            <button id="prev">
+
+                ◀
+
+            </button>
+
+            <h2 id="monthTitle">
+
+                Julho
+
+            </h2>
+
+            <button id="next">
+
+                ▶
+
+            </button>
+
+        </div>
+
+        <div class="weekdays">
+
+            <span>Dom</span>
+            <span>Seg</span>
+            <span>Ter</span>
+            <span>Qua</span>
+            <span>Qui</span>
+            <span>Sex</span>
+            <span>Sáb</span>
+
+        </div>
+
+        <div id="calendar"></div>
+
+    </section>
+
+</main>
+
+<div id="modal">
+
+    <div id="modalContent">
+
+        <div class="modalHeader">
+
+            <h2 id="modalDate">
+
+                Novo Post
+
+            </h2>
+
+            <button id="closeModal">
+
+                ✕
+
+            </button>
+
+        </div>
+
+        <label>Título</label>
+
+        <input
+            id="title"
+            type="text">
+
+        <label>Tipo</label>
+
+        <select id="type">
+
+            <option>Feed</option>
+            <option>Stories</option>
+            <option>Reels</option>
+            <option>Carrossel</option>
+
+        </select>
+
+        <label>Legenda</label>
+
+        <textarea id="caption"></textarea>
+
+        <label>Link Drive</label>
+
+        <input
+            id="drive"
+            type="text">
+
+        <label>Thumbnail</label>
+
+        <input
+            id="thumbnail"
+            type="text">
+
+        <label>Status</label>
+
+        <select id="status">
+
+            <option>Pendente</option>
+            <option>Produção</option>
+            <option>Postado</option>
+
+        </select>
+
+        <label>Responsável</label>
+
+        <input
+            id="responsavel"
+            type="text"
+            placeholder="Ex.: Enzo">
+
+        <label>Observações</label>
+
+        <textarea id="obs"></textarea>
+
+        <div class="buttons">
+
+            <button id="copyCaption">
+
+                Copiar legenda
+
+            </button>
+
+            <button id="openDrive">
+
+                Abrir Drive
+
+            </button>
+
+            <button id="save">
+
+                Salvar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/modal.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
